@@ -1041,6 +1041,13 @@
     opacity: 1;
     transform: translateY(0);
   }
+
+  /* --- REVIEWS --- */
+  .reviews-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+  .review { background: var(--cream); border: 1px solid var(--line); padding: 36px 34px; display: flex; flex-direction: column; justify-content: space-between; }
+  .review blockquote { font-family: var(--serif); font-size: 22px; line-height: 1.45; }
+  .review figcaption { margin-top: 18px; font-size: 13px; letter-spacing: 0.04em; color: var(--ink-soft); }
+  @media (max-width: 760px) { .reviews-grid { grid-template-columns: 1fr; } .review { padding: 28px 24px; } }
 </style>
 
 <!-- =========================================================
@@ -1273,6 +1280,23 @@
         <h3>A home, not a hotel</h3>
         <p>A warm stone gîte with open fire, wooden interiors, a dedicated yoga room and quiet corners to retreat into. Nourishing food prepared by a private chef on-site.</p>
       </div>
+    </div>
+  </div>
+</section>
+
+<!-- --- REVIEWS --- -->
+<section id="reviews" style="padding-top: 0;">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="divider"></div>
+      <div class="eyebrow">Retreat 2026</div>
+      <h2>What guests <em>say</em>.</h2>
+    </div>
+    <div class="reviews-grid reveal">
+      <figure class="review"><blockquote>“Everything was spot on! The beautiful location, the delicious food, the schedule, the balance between active and free time. But most of all the energy and love and dedication she gave to each one of us.”</blockquote><figcaption>Participant, October 2026</figcaption></figure>
+      <figure class="review"><blockquote>“Overall, this retreat was the perfect combination of yoga, relaxation, great company, and fantastic food. I would highly recommend it. I can't wait to return!”</blockquote><figcaption>Eva Morre</figcaption></figure>
+      <figure class="review"><blockquote>“I have experienced this Still Moving retreat as an awakening for my Ashtanga fire. It was nice to share this feeling with this group of kind people under the lovely guidance from Fanny.”</blockquote><figcaption>Participant, October 2026</figcaption></figure>
+      <figure class="review"><blockquote lang="nl">“De avondcirkel was inspirerend. Locatie midden in de Ardennen was prachtig en de groep was heel verbindend. Genoten en geïnspireerd, dank je wel Fanny en Diogo!”</blockquote><figcaption>Astrid</figcaption></figure>
     </div>
   </div>
 </section>
